@@ -7,4 +7,10 @@ function printFun():void {
 printFun();
 echo "<hr>";
 
+// 2.
+function printFullName($first_name, $last_name):void {
+    echo "$first_name $last_name";
+}
+printFullName("Mohammad", "Sleiman");
+echo "<hr>";
 ?>
