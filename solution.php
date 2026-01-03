@@ -23,4 +23,10 @@ function printNumbers(...$numbers):void {
 printNumbers(1, 2, 3, 4, 5);
 echo "<hr>";
 
+// 4.
+function printMessage($message = "Hello, Guest!"):void {
+    echo $message;
+}
+printMessage();
+echo "<hr>";
 ?>
