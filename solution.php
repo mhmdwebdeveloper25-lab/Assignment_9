@@ -29,4 +29,12 @@ function printMessage($message = "Hello, Guest!"):void {
 }
 printMessage();
 echo "<hr>";
+
+// 5.
+function printSentence($name, $age, $city):void {
+    echo "$name is $age years old and lives $city.";
+}
+printSentence(age:25, city:"Beirut", name:"Samy");
+echo "<hr>";
+
 ?>
