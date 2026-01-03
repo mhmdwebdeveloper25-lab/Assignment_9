@@ -43,4 +43,14 @@ function multiplication($n1, $n2):void {
 }
 multiplication(1, 5);
 echo "<hr>";
+
+// 7.
+function printOddNumber($isOdd):void {
+    if ($isOdd%2 == 0) {
+        return;
+    }
+    echo "$isOdd is odd number";
+}
+printOddNumber(2);
+
 ?>
