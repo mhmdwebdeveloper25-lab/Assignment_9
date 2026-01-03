@@ -13,4 +13,14 @@ function printFullName($first_name, $last_name):void {
 }
 printFullName("Mohammad", "Sleiman");
 echo "<hr>";
+
+// 3.
+function printNumbers(...$numbers):void {
+    foreach ($numbers as $number) {
+        echo "$number ";
+    }
+}
+printNumbers(1, 2, 3, 4, 5);
+echo "<hr>";
+
 ?>
