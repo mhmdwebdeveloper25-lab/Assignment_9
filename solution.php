@@ -37,4 +37,10 @@ function printSentence($name, $age, $city):void {
 printSentence(age:25, city:"Beirut", name:"Samy");
 echo "<hr>";
 
+// 6.
+function multiplication($n1, $n2):void {
+        echo "$n1 x $n2 = ".($n1 * $n2);
+}
+multiplication(1, 5);
+echo "<hr>";
 ?>
